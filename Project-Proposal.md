@@ -2,7 +2,7 @@
 
 **Team info:**
 
-**Project description: **
+**Project description:**
 
 **Dataset:**
 
