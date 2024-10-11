@@ -1,5 +1,5 @@
 **Project name**
-Cyber Attacks trends in Washington.
+Cyber Incidents trends in Washington.
 
 **Team info:**
 
