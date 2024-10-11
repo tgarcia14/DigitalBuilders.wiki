@@ -14,4 +14,6 @@ Digital Builders plans to analyze the recent cybersecurity incidents in Washingt
 **Dataset:**
 https://catalog.data.gov/dataset/data-breach-notifications-affecting-washington-residents
 
-**Project References:**
+**Project details:**
+
+**References:**
