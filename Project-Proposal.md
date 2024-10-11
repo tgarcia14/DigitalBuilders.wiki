@@ -9,9 +9,10 @@ Tony Garcia - tgarcia14@angelo.edu
 Kevin Minzenmayer - kminzenmayer@angelo.edu
 
 **Project description:**
+Digital Builders plans to analyze the recent cybersecurity incidents in Washington State a major technical state that rivals both California and Texas. We plan to investigate the cause of these incidents(Malware, Phishing, Ransomware, etc.) Use regression modeling to forecast possible cyber attacks. Hopefully, our research into this dataset can inform cybersecurity experts about what major cybersecurity threats are emerging and what possible trends might occur in the future so that way they can implement policies that can further prevent tease attacks.
 
 **Dataset:**
-
+https://catalog.data.gov/dataset/data-breach-notifications-affecting-washington-residents
 **Project**
 
 **References:**
