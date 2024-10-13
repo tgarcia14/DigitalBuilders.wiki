@@ -24,3 +24,6 @@ https://catalog.data.gov/dataset/data-breach-notifications-affecting-washington-
 
 
 **References:**
+Markos, Ereni, et al. "Are data breaches the new norm? Exploring data breach trends, consumer sentiment, and responses to security invasions." Journal of Consumer Affairs 57.3 (2023): 1089-1119.
+
+https://catalog.data.gov/dataset/data-breach-notifications-affecting-washington-residents
