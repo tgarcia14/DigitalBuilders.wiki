@@ -15,7 +15,7 @@ Digital Builders plans to analyze the recent cybersecurity incidents in Washingt
 **Dataset:**
 https://catalog.data.gov/dataset/data-breach-notifications-affecting-washington-residents
 
-This dataset contains about 1214 data breach instances this data features. 
+This dataset contains about 1214 data breach instances from the state of Washington its data features include: 
 
 * DateAware and DateSubmitted: Dates when the breach was detected and reported.
 * DataBreachCause: Cause of the breach (e.g., phishing, malware).
