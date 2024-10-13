@@ -16,5 +16,6 @@ Digital Builders plans to analyze the recent cybersecurity incidents in Washingt
 https://catalog.data.gov/dataset/data-breach-notifications-affecting-washington-residents
 
 **Project details:**
+Data Wrangling: This particular dataset does have some empty columns for some of the rows we will either have to remove them from the dataset or input data into them. We need also to standardise some of the data from float values to int values.
 
 **References:**
