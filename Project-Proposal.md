@@ -16,8 +16,8 @@ Digital Builders plans to analyze the recent cybersecurity incidents in Washingt
 https://catalog.data.gov/dataset/data-breach-notifications-affecting-washington-residents
 
 **Project details:**
-Data Wrangling: This particular dataset does have some empty data frames for some of the rows we will either have to remove them from the dataset or input data into them. We need also to standardize some of the data from float values to int values.
+Data Wrangling: This particular dataset does have some empty data frames for some of the rows we will either have to remove them from the dataset or input data into them. We also need to standardize some of the data from float values to int values.
 
-Data Exploration: Visualize trends between the type of malware and the type it takes to recover, the number of people affected.
+Data Exploration: Explore trends between the type of malware and the type it takes to recover, the number of people affected. Which industries are most affected by the various kinds of data breaches.
 
 **References:**
