@@ -15,6 +15,17 @@ Digital Builders plans to analyze the recent cybersecurity incidents in Washingt
 **Dataset:**
 https://catalog.data.gov/dataset/data-breach-notifications-affecting-washington-residents
 
+This dataset contains about 1214 data breach instances this data features. 
+
+* DateAware and DateSubmitted: Dates when the breach was detected and reported.
+* DataBreachCause: Cause of the breach (e.g., phishing, malware).
+* WashingtoniansAffected: Number of residents affected.
+* IndustryType and BusinessType: Types of industries and businesses involved.
+* CyberattackType: Specific attack types for cyber breaches.
+* DaysToContainBreach and DaysToIdentifyBreach: Time metrics related to breach containment and identification.
+* DaysElapsedBeforeNotification: Time taken before affected individuals were notified.
+
+
 **Project details:**
 * Data Wrangling: This particular dataset does have some empty data frames for some of the rows we will either have to remove them from the dataset or input data into them. We also need to standardize some of the data from float values to int values.
 
@@ -26,4 +37,4 @@ https://catalog.data.gov/dataset/data-breach-notifications-affecting-washington-
 **References:**
 Markos, Ereni, et al. "Are data breaches the new norm? Exploring data breach trends, consumer sentiment, and responses to security invasions." Journal of Consumer Affairs 57.3 (2023): 1089-1119.
 
-https://catalog.data.gov/dataset/data-breach-notifications-affecting-washington-residents
+
